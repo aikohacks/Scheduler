@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Dashboard</title>
+  <link rel="stylesheet" href="student.css">
+</head>
+<body>
+  <header>
+    <h1>Smart Scheduler - Student</h1>
+    <button class="logout-btn" onclick="logout()">Logout</button>
+  </header>
+
+  <div class="dashboard">
+    <aside class="sidebar">
+      <h2>Menu</h2>
+      <button onclick="viewTimetable()">📅 View Timetable</button>
+      <button onclick="viewAttendance()">📊 View Attendance</button>
+      <button onclick="joinClass()">💻 Join Class</button>
+    </aside>
+
+    <main class="content">
+      <h2>Welcome, Student!</h2>
+      <p>Choose an option from the left to continue.</p>
+    </main>
+  </div>
+
+  <script src="student.js"></script>
+</body>
+</html>

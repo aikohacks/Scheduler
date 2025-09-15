@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Teacher Dashboard</title>
+  <link rel="stylesheet" href="teacher.css">
+</head>
+<body>
+  <header>
+    <h1>Smart Scheduler - Teacher</h1>
+    <button class="logout-btn" onclick="logout()">Logout</button>
+  </header>
+
+  <div class="dashboard">
+    <aside class="sidebar">
+      <h2>Menu</h2>
+      <button onclick="viewClasses()">📚 View Classes</button>
+      <button onclick="markAttendance()">✅ Mark Attendance</button>
+      <button onclick="viewTimetable()">📅 View Timetable</button>
+    </aside>
+
+    <main class="content">
+      <h2>Welcome, Teacher!</h2>
+      <p>Select an option from the left to begin your tasks.</p>
+    </main>
+  </div>
+
+  <script src="teacher.js"></script>
+</body>
+</html>
